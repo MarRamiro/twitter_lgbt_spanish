@@ -1,0 +1,147 @@
+Main: 590,906 tweets   Benchmark: 636,552 tweets
+Toxic Main: 51862   Toxic Benchmark: 15767
+
+=== Kolmogorov-Smirnov tests ===
+Main vs Benchmark, toxicity: D = 0.320, p = 0
+Main vs Benchmark, severe_toxicity: D = 0.400, p = 0
+Main vs Benchmark, identity_attack: D = 0.571, p = 0
+Largest p value among consecutive period comparisons: 8.51e-16
+
+=== Median and 90th percentile of TOXICITY ===
+Main, all years: median 0.234, p90 0.674
+Main, Pre-Musk: median 0.199, p90 0.621
+Main, Post-Musk: median 0.304, p90 0.757
+Benchmark, all years: median 0.039, p90 0.440
+Benchmark, Pre-Musk: median 0.042, p90 0.439
+Benchmark, Post-Musk: median 0.067, p90 0.514
+
+=== Main Dataset, share of tweets by TOXICITY range (%) ===
+Pre-Pandemic: below 0.1 35.20  0.1 to 0.4 39.93  above 0.7 8.03
+Pandemic: below 0.1 26.04  0.1 to 0.4 47.55  above 0.7 7.16
+Pre-Musk: below 0.1 34.79  0.1 to 0.4 40.90  above 0.7 6.96
+Post-Musk: below 0.1 23.22  0.1 to 0.4 41.30  above 0.7 12.42
+
+=== Tweets per year, by period ===
+Toxic Main: Pre-Pandemic 3,398  Pandemic 8,048  Pre-Musk 4,042  Post-Musk 6,246   changes +136.82%  -49.78%  +54.55%
+Main: Pre-Pandemic 42,308  Pandemic 112,392  Pre-Musk 58,044  Post-Musk 50,295   changes +165.65%  -48.36%  -13.35%
+Toxic Benchmark: Pre-Pandemic 979  Pandemic 1,756  Pre-Musk 1,492  Post-Musk 2,043   changes +79.29%  -15.01%  +36.88%
+Benchmark: Pre-Pandemic 53,352  Pandemic 72,193  Pre-Musk 68,680  Post-Musk 53,414   changes +35.32%  -4.87%  -22.23%
+
+=== Prevalence (% of tweets above the threshold) ===
+Main, toxicity: Pre-Pandemic 8.03  Pandemic 7.16  Pre-Musk 6.96  Post-Musk 12.42   changes -10.85%  -2.76%  +78.37%
+Main, severe_toxicity: Pre-Pandemic 0.26  Pandemic 0.25  Pre-Musk 0.14  Post-Musk 0.60   changes -5.72%  -45.37%  +343.13%
+Main, identity_attack: Pre-Pandemic 0.57  Pandemic 0.53  Pre-Musk 0.51  Post-Musk 1.14   changes -6.67%  -4.31%  +123.16%
+Main, toxicity, change from previous year: 2023 +10.32%  2024 +51.92%  2025 +32.11%   2025 level 17.25%
+Main, toxicity over all years: 8.78%
+Benchmark, toxicity: Pre-Pandemic 1.84  Pandemic 2.43  Pre-Musk 2.17  Post-Musk 3.82   changes +32.50%  -10.66%  +76.01%
+Benchmark, severe_toxicity: Pre-Pandemic 0.04  Pandemic 0.05  Pre-Musk 0.03  Post-Musk 0.10   changes +53.31%  -42.05%  +228.93%
+Benchmark, identity_attack: Pre-Pandemic 0.03  Pandemic 0.02  Pre-Musk 0.03  Post-Musk 0.07   changes -17.89%  +8.03%  +175.70%
+Benchmark, toxicity, change from previous year: 2023 +27.64%  2024 +36.59%  2025 +40.12%   2025 level 5.47%
+Benchmark, toxicity over all years: 2.48%
+Main / Benchmark ratio over all years: 3.54
+Main, severe_toxicity: 2015 0.18%  2025 1.07%  change +499%
+Main, identity_attack: 2015 0.69%  2025 1.73%  change +150%
+
+=== Trans and gender-diverse subset ===
+72693 tweets. Pre-Pandemic 2.44  Pandemic 3.05  Pre-Musk 2.15  Post-Musk 5.71   changes +25.21%  -29.70%  +165.89%
+2015 2.31%   2025 9.22%   ratio 3.99
+
+=== Robustness check: prevalence of toxicity, Pre-Musk to Post-Musk ===
+                                     Tweets Pre-Musk (%) Post-Musk (%) toxicity change (%) severe_toxicity change (%) identity_attack change (%)
+Selection                                                                                                                                       
+Main, all tweets                    590,906         6.96         12.42               +78.4                     +343.1                     +123.2
+Main, from 16:10                    278,111         8.01         12.88               +60.8                     +253.7                      +90.2
+Trans subset, all tweets             72,693         2.15          5.71              +165.9              too few cases              too few cases
+Trans subset, from 16:10             34,151         2.26          5.09              +125.1              too few cases              too few cases
+Benchmark, all tweets               636,552         2.17          3.82               +76.0                     +228.9                     +175.7
+Benchmark, from 16:10               265,037         2.33          3.97               +69.9                     +115.7                     +170.1
+Benchmark, same minutes every year  571,507         2.19          3.88               +77.3                     +228.4                     +173.8
+
+=== Appendix: tweets per year and tweets above the threshold ===
+      Main Total  Main Toxic  Main Severe  Main Identity  Benchmark Total  Benchmark Toxic  Benchmark Severe  Benchmark Identity
+year                                                                                                                            
+2015       50899        3803           91            352            57295              903                19                  26
+2016       32908        2512           73            172            55765              890                16                   8
+2017       34257        3285          127            210            49947              994                19                  18
+2018       39541        3042          114            188            49210              830                17                  11
+2019       53935        4350          154            288            54541             1280                23                  18
+2020      112392        8048          280            600            72193             1756                39                  18
+2021       66564        4224           88            343            71443             1510                21                  17
+2022       49525        3859           70            250            65917             1475                22                  20
+2023       57907        4978          169            348            66557             1901                36                  23
+2024       54388        7103          328            705            57060             2226                67                  50
+2025       38590        6658          413            667            36624             2002                62                  46
+
+=== Appendix: threshold sensitivity (prevalence %, score >= threshold) ===
+Main      toxicity         0.60  Pre-Musk 11.00  Post-Musk 18.11  change +64.7%
+Main      toxicity         0.65  Pre-Musk 8.69  Post-Musk 14.90  change +71.5%
+Main      toxicity         0.70  Pre-Musk 6.96  Post-Musk 12.42  change +78.4%
+Main      toxicity         0.75  Pre-Musk 5.82  Post-Musk 10.68  change +83.4%
+Main      toxicity         0.80  Pre-Musk 3.97  Post-Musk 7.70  change +94.0%
+Main      severe_toxicity  0.60  Pre-Musk 1.60  Post-Musk 4.36  change +171.5%
+Main      severe_toxicity  0.65  Pre-Musk 0.53  Post-Musk 1.85  change +250.7%
+Main      severe_toxicity  0.70  Pre-Musk 0.14  Post-Musk 0.60  change +343.1%
+Main      severe_toxicity  0.75  Pre-Musk 0.03  Post-Musk 0.15  change +336.0%
+Main      severe_toxicity  0.80  Pre-Musk 0.03  Post-Musk 0.13  change +344.0%
+Main      identity_attack  0.60  Pre-Musk 2.51  Post-Musk 4.68  change +86.0%
+Main      identity_attack  0.65  Pre-Musk 1.10  Post-Musk 2.31  change +110.2%
+Main      identity_attack  0.70  Pre-Musk 0.51  Post-Musk 1.14  change +123.2%
+Main      identity_attack  0.75  Pre-Musk 0.19  Post-Musk 0.47  change +146.6%
+Main      identity_attack  0.80  Pre-Musk 0.06  Post-Musk 0.17  change +169.3%
+Benchmark toxicity         0.60  Pre-Musk 4.22  Post-Musk 6.90  change +63.4%
+Benchmark toxicity         0.65  Pre-Musk 2.98  Post-Musk 5.06  change +69.6%
+Benchmark toxicity         0.70  Pre-Musk 2.17  Post-Musk 3.82  change +76.0%
+Benchmark toxicity         0.75  Pre-Musk 1.64  Post-Musk 3.02  change +84.4%
+Benchmark toxicity         0.80  Pre-Musk 0.91  Post-Musk 1.82  change +100.5%
+Benchmark severe_toxicity  0.60  Pre-Musk 0.36  Post-Musk 0.76  change +109.7%
+Benchmark severe_toxicity  0.65  Pre-Musk 0.14  Post-Musk 0.29  change +109.1%
+Benchmark severe_toxicity  0.70  Pre-Musk 0.03  Post-Musk 0.10  change +228.9%
+Benchmark severe_toxicity  0.75  Pre-Musk 0.01  Post-Musk 0.02  change +285.7%
+Benchmark severe_toxicity  0.80  Pre-Musk 0.01  Post-Musk 0.02  change +285.7%
+Benchmark identity_attack  0.60  Pre-Musk 0.11  Post-Musk 0.27  change +146.9%
+Benchmark identity_attack  0.65  Pre-Musk 0.05  Post-Musk 0.13  change +140.9%
+Benchmark identity_attack  0.70  Pre-Musk 0.03  Post-Musk 0.07  change +175.7%
+Benchmark identity_attack  0.75  Pre-Musk 0.01  Post-Musk 0.03  change +130.1%
+Benchmark identity_attack  0.80  Pre-Musk 0.01  Post-Musk 0.01  change +157.2%
+main_engagement.csv: likes and retweets of 590,906 tweets
+benchmark_engagement.csv: likes and retweets of 636,552 tweets
+
+=== Mean likes per tweet (Mann-Whitney U, Bonferroni threshold 0.00042) ===
+Toxic Main: Pre-Pandemic 2.09  Pandemic 11.40  Pre-Musk 4.73  Post-Musk 8.48
+    +444.41% (p=1.7e-75, significant)  -58.50% (p=0.0014)  +79.16% (p=6.9e-08, significant)
+Main: Pre-Pandemic 5.72  Pandemic 13.46  Pre-Musk 12.53  Post-Musk 25.23
+    +135.37% (p=0, significant)  -6.95% (p=0.0034)  +101.46% (p=2.2e-133, significant)
+Toxic Benchmark: Pre-Pandemic 3.24  Pandemic 23.08  Pre-Musk 3.21  Post-Musk 7.68
+    +613.27% (p=1.8e-05, significant)  -86.08% (p=0.9)  +139.18% (p=0.56)
+Benchmark: Pre-Pandemic 3.69  Pandemic 10.21  Pre-Musk 9.85  Post-Musk 14.86
+    +176.38% (p=0, significant)  -3.53% (p=0.015)  +50.89% (p=1.6e-43, significant)
+Toxic Main / Main ratio: Pre-Pandemic 0.37  Pandemic 0.85  Pre-Musk 0.38  Post-Musk 0.34
+
+=== Aggregate likes per year ===
+Toxic Main: Pre-Pandemic 7,118  Pandemic 91,770  Pre-Musk 19,124  Post-Musk 52,954   changes +1189.27%  -79.16%  +176.90%
+Main: Pre-Pandemic 241,954  Pandemic 1,512,854  Pre-Musk 727,028  Post-Musk 1,269,146   changes +525.27%  -51.94%  +74.57%
+Toxic Benchmark: Pre-Pandemic 3,169  Pandemic 40,529  Pre-Musk 4,795  Post-Musk 15,699   changes +1178.84%  -88.17%  +227.40%
+Benchmark: Pre-Pandemic 197,020  Pandemic 736,822  Pre-Musk 676,192  Post-Musk 793,495   changes +273.98%  -8.23%  +17.35%
+
+=== Mean retweets per tweet (Mann-Whitney U, Bonferroni threshold 0.00042) ===
+Toxic Main: Pre-Pandemic 0.66  Pandemic 2.33  Pre-Musk 0.67  Post-Musk 0.84
+    +252.82% (p=0.22)  -71.27% (p=2.1e-08, significant)  +24.78% (p=7.7e-07, significant)
+Main: Pre-Pandemic 2.18  Pandemic 2.98  Pre-Musk 2.49  Post-Musk 3.93
+    +36.81% (p=4.9e-21, significant)  -16.40% (p=3.4e-14, significant)  +57.57% (p=1.7e-177, significant)
+Toxic Benchmark: Pre-Pandemic 1.26  Pandemic 6.34  Pre-Musk 0.45  Post-Musk 0.75
+    +403.69% (p=0.00056)  -92.92% (p=0.12)  +67.48% (p=0.0014)
+Benchmark: Pre-Pandemic 1.68  Pandemic 2.44  Pre-Musk 1.70  Post-Musk 2.40
+    +45.43% (p=3.4e-19, significant)  -30.15% (p=5.2e-10, significant)  +40.59% (p=2.1e-44, significant)
+Toxic Main / Main ratio: Pre-Pandemic 0.30  Pandemic 0.78  Pre-Musk 0.27  Post-Musk 0.21
+
+=== Aggregate retweets per year ===
+Toxic Main: Pre-Pandemic 2,246  Pandemic 18,766  Pre-Musk 2,707  Post-Musk 5,221   changes +735.53%  -85.57%  +92.86%
+Main: Pre-Pandemic 92,280  Pandemic 335,388  Pre-Musk 144,806  Post-Musk 197,709   changes +263.45%  -56.82%  +36.53%
+Toxic Benchmark: Pre-Pandemic 1,233  Pandemic 11,135  Pre-Musk 670  Post-Musk 1,536   changes +803.08%  -93.98%  +129.25%
+Benchmark: Pre-Pandemic 89,519  Pandemic 176,166  Pre-Musk 117,070  Post-Musk 128,006   changes +96.79%  -33.55%  +9.34%
+
+=== Robustness check: aggregate engagement, Pre-Musk to Post-Musk ===
+Toxic Main, likes: all tweets +176.9%   from 16:10 +166.4%
+Toxic Main, retweets: all tweets +92.9%   from 16:10 +90.1%
+Main, likes: all tweets +74.6%   from 16:10 +159.4%
+Main, retweets: all tweets +36.5%   from 16:10 +109.7%

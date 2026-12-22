@@ -1,0 +1,9 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+jupyter
+requests
+google-api-python-client
+scikit-learn
