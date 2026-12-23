@@ -145,3 +145,37 @@ Toxic Main, likes: all tweets +176.9%   from 16:10 +166.4%
 Toxic Main, retweets: all tweets +92.9%   from 16:10 +90.1%
 Main, likes: all tweets +74.6%   from 16:10 +159.4%
 Main, retweets: all tweets +36.5%   from 16:10 +109.7%
+
+=== Robustness check: engagement without the top 1% of tweets, Pre-Musk to Post-Musk ===
+Toxic Main, likes
+  all tweets: mean +79.2%   total per year +176.9%
+  without top 1%: mean +4.4%   total per year +61.4%
+  tweets with at least one: 42.3% to 37.9%   received by the top 1%: 63% to 79%
+Toxic Main, retweets
+  all tweets: mean +24.8%   total per year +92.9%
+  without top 1%: mean -27.4%   total per year +12.1%
+  tweets with at least one: 10.3% to 8.4%   received by the top 1%: 74% to 85%
+Main, likes
+  all tweets: mean +101.5%   total per year +74.6%
+  without top 1%: mean +7.8%   total per year -6.6%
+  tweets with at least one: 55.2% to 50.5%   received by the top 1%: 68% to 83%
+Main, retweets
+  all tweets: mean +57.6%   total per year +36.5%
+  without top 1%: mean -10.2%   total per year -22.2%
+  tweets with at least one: 21.3% to 16.9%   received by the top 1%: 71% to 83%
+Toxic Benchmark, likes
+  all tweets: mean +139.2%   total per year +227.4%
+  without top 1%: mean +25.2%   total per year +71.4%
+  tweets with at least one: 39.4% to 38.4%   received by the top 1%: 55% to 77%
+Toxic Benchmark, retweets
+  all tweets: mean +67.5%   total per year +129.3%
+  without top 1%: mean -9.5%   total per year +23.9%
+  tweets with at least one: 10.9% to 8.8%   received by the top 1%: 64% to 80%
+Benchmark, likes
+  all tweets: mean +50.9%   total per year +17.3%
+  without top 1%: mean +16.0%   total per year -9.8%
+  tweets with at least one: 50.2% to 47.3%   received by the top 1%: 73% to 79%
+Benchmark, retweets
+  all tweets: mean +40.6%   total per year +9.3%
+  without top 1%: mean -5.8%   total per year -26.7%
+  tweets with at least one: 14.9% to 13.1%   received by the top 1%: 77% to 84%
